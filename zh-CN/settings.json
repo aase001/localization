@@ -207,7 +207,7 @@
     "customSubtitle": "设置加载新模型时的默认上下文长度。如果模型支持的最大上下文长度更低，则使用模型的值。",
     "invalidNaNError": "无效的上下文长度值。将使用 {{value}}",
     "invalidRangeError": "无效的上下文长度值。应在 1 到 2^30 之间。将使用 {{value}}",
-    "largeContextWarning": "上下文长度越高，模型占用的内存越多。如果不确定，请不要更改默认值"
+    "largeContextWarning": "上下文越长，模型占用的内存越多。如果不确定，请不要更改默认值"
   },
   "jitTTL": {
     "subtitle": "JIT \u52a0\u8f7d\u7684\u6a21\u578b\u5728\u7a7a\u95f2\u6307\u5b9a\u65f6\u957f\u540e\u5c06\u81ea\u52a8\u5378\u8f7d\u3002"

@@ -61,7 +61,7 @@
   "actions/loadLastModel/tooltip": "点击以加载上次与该聊天一起使用的模型：\n\n{{lastModel}}",
   "actions/loadLastModel/error": "加载上次使用的模型失败。",
   "actions/clearLastUsedModel": "清除上次使用的模型",
-  "actions/clearLastUsedModel/error": "清除上次使用的模型失败。",
+  "actions/clearLastUsedModel/error": "无法清除上次使用的模型。",
   "actions/continueCurrentModel": "使用当前模型",
   "actions/continueCurrentModel/tooltip": "当前模型：{{currentModel}}",
   "actions/changeToLastUsedModel": "加载 {{lastModel}}",
@@ -91,7 +91,7 @@
   "actions/createChatAtRoot/error": "在根目录创建聊天失败",
   "actions/createFolderAtRoot": "新建文件夹...",
   "actions/createFolderAtRoot/error": "在根目录创建文件夹失败",
-  "actions/createFolder/error": "创建文件夹失败",
+  "actions/createFolder/error": "无法创建文件夹",
   "actions/openInFolder/mac": "在 Finder 中显示",
   "actions/openInFolder/pc": "在文件资源管理器中显示",
 

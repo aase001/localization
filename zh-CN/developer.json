@@ -53,8 +53,8 @@
   "serverOptions/allowMcp/mode/off/hint": "不允许服务器请求使用 MCP",
   "serverOptions/allowMcp/mode/remote": "远程",
   "serverOptions/allowMcp/mode/remote/hint": "允许连接到远程 MCP 服务器",
-  "serverOptions/start/error": "启动服务器失败",
-  "serverOptions/stop/error": "停止服务器失败",
+  "serverOptions/start/error": "无法启动服务器",
+  "serverOptions/stop/error": "无法停止服务器",
 
   "serverLogs/scrollToBottom": "跳转到底部",
   "serverLogs/clearLogs": "清除日志 ({{shortcut}})",
